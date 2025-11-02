@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>car</title>
+    <style>
+      body {
+        width: 100%;
+        height: 100vh;
+        background-image: url(bg.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        overflow: hidden;
+      }
+
+      #transform {
+        width: 376px;
+        height: 319px;
+        margin: 560px 0px 0px 0px;
+        float: right;
+        display: inline;
+
+        animation-name: car;
+        position: relative;
+        animation-duration: 3s;
+        animation-delay: 1s;
+        animation-iteration-count: infinite;
+        /* animation-direction: alternate; */
+        transition: 2s ease all;
+      }
+
+      @keyframes car{
+        from{
+          right: 0px;
+        }
+        to{
+          right: 1900px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="transform">
+      <img src="car.png" alt="" width="376" height="319" />
+    </div>
+  </body>
+</html>
